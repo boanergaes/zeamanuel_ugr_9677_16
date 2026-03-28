@@ -1,3 +1,58 @@
+# ===== Flutter / Dart =====
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Flutter-specific
+.flutter-plugins
+.flutter-plugins-dependencies
+.flutter-versions
+.flutter-plugins
+
+# Generated files
+**/generated_plugin_registrant.dart
+
+# ===== Android =====
+**/android/.gradle/
+**/android/app/build/
+**/android/build/
+**/android/local.properties
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+
+# ===== iOS =====
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/build/
+
+# ===== macOS =====
+**/macos/Pods/
+**/macos/build/
+
+# ===== Windows =====
+**/windows/build/
+
+# ===== Linux =====
+**/linux/build/
+
+# ===== Web =====
+**/build/web/
+
+# ===== IDE / Editor =====
+.vscode/
+.idea/
+*.iml
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
+
+
 # Miscellaneous
 *.class
 *.log
