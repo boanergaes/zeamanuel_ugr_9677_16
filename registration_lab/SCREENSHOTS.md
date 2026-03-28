@@ -6,3 +6,6 @@
 
 # Register lab screenshot 3
 ![Register lab screenshot 3](./screenshots/register-ss3.jpg)
+
+# Register lab widget tree
+![Register lab screenshot 3](./screenshots/widget-tree.png)
